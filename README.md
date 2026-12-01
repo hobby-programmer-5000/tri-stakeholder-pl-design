@@ -2,11 +2,12 @@
 
 **Co-Designing Programming Languages for Humans, AI Agents, and Machines: Empirical Foundations for Domain-Balanced, Auditable, and Compiler-Verified Software**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24711531.svg)](https://doi.org/10.5281/zenodo.24711531)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![Paper & Data License: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE-CC-BY-4.0.md)
-[![Archive Target: Zenodo](https://img.shields.io/badge/Archival%20Preprint-Zenodo%20Ready-6D28D9.svg)](ZENODO_PUBLISH_GUIDE.md)
 
-> **Read the Papers Directly:**
+> **Published Archival Preprint (Zenodo DOI):**
+> - **Version 1.0.0 DOI:** https://doi.org/10.5281/zenodo.24711531 *(All-Versions Concept DOI: https://doi.org/10.5281/zenodo.24711530)*
 > - **English Archival Manuscript (14 pp., OOPSLA/ICSE format):** [paper/manuscript_en.pdf](paper/manuscript_en.pdf) | [paper/manuscript_en.md](paper/manuscript_en.md)
 > - **Korean Executive Summary (4 pp.):** [paper/executive_summary_ko.pdf](paper/executive_summary_ko.pdf) | [paper/executive_summary_ko.md](paper/executive_summary_ko.md)
 > - **Interactive 12-Language × 5-Domain Bouncing-Ball Race:** [visualizations/benchmark_race.html](visualizations/benchmark_race.html)
@@ -101,6 +102,21 @@ python paper/build_pdfs.py
 ```
 
 ---
+
+## Citation
+
+```bibtex
+@misc{hobby_programmer_5000_2026_tri_stakeholder_pl,
+  author       = {hobby-programmer-5000 and {Gemini 4 Neon (Antigravity)}},
+  title        = {{Co-Designing Programming Languages for Humans, AI Agents, and Machines: Empirical Foundations for Domain-Balanced, Auditable, and Compiler-Verified Software}},
+  year         = 2026,
+  month        = dec,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24711531},
+  url          = {https://doi.org/10.5281/zenodo.24711531}
+}
+```
 
 ## Dual Licensing
 

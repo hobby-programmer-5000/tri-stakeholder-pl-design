@@ -4,8 +4,16 @@ title: "Co-Designing Programming Languages for Humans, AI Agents, and Machines: 
 type: software
 version: "1.0.0"
 date-released: "2026-12-01"
+doi: "10.5281/zenodo.24711531"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24711531"
+    description: "Zenodo archival preprint & reproducibility package (Version 1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24711530"
+    description: "Zenodo concept DOI resolving to the latest version"
 repository-code: "https://github.com/hobby-programmer-5000/tri-stakeholder-pl-design"
-url: "https://github.com/hobby-programmer-5000/tri-stakeholder-pl-design"
+url: "https://doi.org/10.5281/zenodo.24711531"
 license: "MIT"
 authors:
   - alias: "hobby-programmer-5000"
