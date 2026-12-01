@@ -1,0 +1,79 @@
+{
+  "module": "d3_io",
+  "source": "benchmarks/langs/verispec/d3_io.vs",
+  "total_functions": 3,
+  "pure_functions": 1,
+  "side_effect_functions": 2,
+  "contracted_functions": 1,
+  "non_main_contract_coverage": 0.5,
+  "total_unchecked_blocks": 0,
+  "max_mutable_locals": 4,
+  "avg_mutable_locals": 2.0,
+  "max_cyclomatic_complexity": 8,
+  "wm_bound_exceeded_functions": [],
+  "human_review_focus_count": 2,
+  "human_review_focus": [
+    {
+      "function": "process_logs",
+      "domain": "io",
+      "reasons": [
+        "external I/O surface"
+      ]
+    },
+    {
+      "function": "main",
+      "domain": "io",
+      "reasons": [
+        "external I/O surface"
+      ]
+    }
+  ],
+  "warnings": [],
+  "functions": [
+    {
+      "name": "combine_key",
+      "domain": "io",
+      "declared_effects": [
+        "pure"
+      ],
+      "requires": 0,
+      "ensures": 0,
+      "mutable_vars": 0,
+      "immutable_vars": 2,
+      "cyclomatic_complexity": 1,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    },
+    {
+      "name": "process_logs",
+      "domain": "io",
+      "declared_effects": [
+        "alloc",
+        "fs_read"
+      ],
+      "requires": 0,
+      "ensures": 1,
+      "mutable_vars": 4,
+      "immutable_vars": 10,
+      "cyclomatic_complexity": 7,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    },
+    {
+      "name": "main",
+      "domain": "io",
+      "declared_effects": [
+        "alloc",
+        "fs_read",
+        "io"
+      ],
+      "requires": 0,
+      "ensures": 0,
+      "mutable_vars": 2,
+      "immutable_vars": 6,
+      "cyclomatic_complexity": 8,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    }
+  ]
+}

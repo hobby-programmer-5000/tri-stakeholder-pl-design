@@ -1,0 +1,50 @@
+{
+  "title": "Co-Designing Programming Languages for Humans, AI Agents, and Machines: Empirical Foundations for Domain-Balanced, Auditable, and Compiler-Verified Software",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-01",
+  "version": "1.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "hobby-programmer-5000",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Gemini 4 Neon (Antigravity)",
+      "affiliation": "AI Co-Author (Google DeepMind Model via Antigravity)"
+    }
+  ],
+  "keywords": [
+    "programming language design",
+    "human-AI collaboration",
+    "compiler verification",
+    "software auditability",
+    "cross-domain benchmarking",
+    "design by contract",
+    "effect systems",
+    "LLM code generation"
+  ],
+  "description": "<p>Programming language design has historically balanced machine execution efficiency against human authoring ergonomics. As large language models (LLMs) increasingly generate and refactor production code, a prominent counter-argument contends that authoring cost approaches zero and that software should default exclusively to the fastest, lowest-level native languages. This view overlooks a third constraint: humans remain legally and operationally accountable for reviewing, approving, and maintaining AI-generated code, while machines execute heterogeneous workloads where no single language dominates every domain.</p><p>This Zenodo archival package accompanies our study proposing a tri-stakeholder research direction for programming language design that treats human auditability, compiler-enforced AI verification, and balanced cross-domain machine efficiency as joint first-class objectives. Included are the full English manuscript (<code>paper/manuscript_en.pdf</code> and <code>.md</code>), a Korean executive summary (<code>paper/executive_summary_ko.pdf</code> and <code>.md</code>), the executable <code>VeriSpec v0.1</code> prototype compiler (3,437 lines of Python + 212 lines of unit tests), a 12-language &times; 5-domain bit-for-bit verified benchmark suite (60 programs), an interactive bouncing-ball race visualizer (<code>visualizations/benchmark_race.html</code>), publication figures (<code>fig1</code>&ndash;<code>fig5</code>), and raw measurements from 180 live Google GenAI Interactions API runs (<code>Gemini 4 Hydrogen</code> and <code>Gemini 4 Neon</code>).</p><p><strong>AI Co-Authorship &amp; Transparency Notice:</strong> This study, prototype compiler, benchmark suite, and manuscript were co-authored by a human independent researcher (<code>hobby-programmer-5000</code>) and an AI system (<code>Gemini 4 Neon</code> via Antigravity). Full CRediT role disclosures are documented in <code>CONTRIBUTORS.md</code> and Section 8 of the manuscript.</p><p><strong>Acknowledgments:</strong> Conceptualized in response to public technical discussions initiated by Ibro (<code>@axeng200</code>, https://x.com/axeng200/status/2126421896304750770, extending Ben Dicken <code>@BenjDicken</code>'s bouncing-ball benchmark format) and kenji (<code>@kenjinote</code>, https://x.com/kenjinote/status/2127317663924056163).</p>",
+  "notes": "Dual licensing: Source code, benchmarks, and VeriSpec v0.1 compiler are licensed under MIT (LICENSE); manuscript text, Korean executive summary, figures, and datasets are licensed under CC BY 4.0 (LICENSE-CC-BY-4.0.md). Source repository: https://github.com/hobby-programmer-5000/tri-stakeholder-pl-design. Contact: hobbyprogrammer5000@gmail.com.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hobby-programmer-5000/tri-stakeholder-pl-design",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://x.com/axeng200/status/2126421896304750770",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://x.com/kenjinote/status/2127317663924056163",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

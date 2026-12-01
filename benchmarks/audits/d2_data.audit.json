@@ -1,0 +1,112 @@
+{
+  "module": "d2_data",
+  "source": "benchmarks/langs/verispec/d2_data.vs",
+  "total_functions": 6,
+  "pure_functions": 2,
+  "side_effect_functions": 4,
+  "contracted_functions": 5,
+  "non_main_contract_coverage": 1.0,
+  "total_unchecked_blocks": 0,
+  "max_mutable_locals": 3,
+  "avg_mutable_locals": 1.67,
+  "max_cyclomatic_complexity": 9,
+  "wm_bound_exceeded_functions": [],
+  "human_review_focus_count": 1,
+  "human_review_focus": [
+    {
+      "function": "main",
+      "domain": "data",
+      "reasons": [
+        "external I/O surface"
+      ]
+    }
+  ],
+  "warnings": [],
+  "functions": [
+    {
+      "name": "lcg_step",
+      "domain": "data",
+      "declared_effects": [
+        "pure"
+      ],
+      "requires": 1,
+      "ensures": 1,
+      "mutable_vars": 0,
+      "immutable_vars": 0,
+      "cyclomatic_complexity": 1,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    },
+    {
+      "name": "heap_push",
+      "domain": "data",
+      "declared_effects": [
+        "alloc"
+      ],
+      "requires": 2,
+      "ensures": 0,
+      "mutable_vars": 1,
+      "immutable_vars": 3,
+      "cyclomatic_complexity": 3,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    },
+    {
+      "name": "heap_sift_down",
+      "domain": "data",
+      "declared_effects": [
+        "pure"
+      ],
+      "requires": 1,
+      "ensures": 0,
+      "mutable_vars": 2,
+      "immutable_vars": 5,
+      "cyclomatic_complexity": 5,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    },
+    {
+      "name": "dijkstra_sum",
+      "domain": "data",
+      "declared_effects": [
+        "alloc"
+      ],
+      "requires": 1,
+      "ensures": 1,
+      "mutable_vars": 2,
+      "immutable_vars": 6,
+      "cyclomatic_complexity": 9,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    },
+    {
+      "name": "run_once",
+      "domain": "data",
+      "declared_effects": [
+        "alloc"
+      ],
+      "requires": 0,
+      "ensures": 1,
+      "mutable_vars": 3,
+      "immutable_vars": 14,
+      "cyclomatic_complexity": 6,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    },
+    {
+      "name": "main",
+      "domain": "data",
+      "declared_effects": [
+        "alloc",
+        "io"
+      ],
+      "requires": 0,
+      "ensures": 0,
+      "mutable_vars": 2,
+      "immutable_vars": 3,
+      "cyclomatic_complexity": 5,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    }
+  ]
+}

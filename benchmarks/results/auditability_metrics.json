@@ -1,0 +1,1004 @@
+{
+  "per_language": {
+    "c": {
+      "total_sloc": 404,
+      "total_approx_tokens": 5200,
+      "total_branch_points": 114,
+      "guardrail_rubric": {
+        "type_safety": 0.5,
+        "memory_safety": 0.0,
+        "race_freedom": 0.0,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 0.0,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 7.1,
+      "domains": {
+        "d1_compute": {
+          "sloc": 52,
+          "chars": 2136,
+          "approx_tokens": 629,
+          "branch_points": 9
+        },
+        "d2_data": {
+          "sloc": 147,
+          "chars": 6142,
+          "approx_tokens": 1840,
+          "branch_points": 35
+        },
+        "d3_io": {
+          "sloc": 73,
+          "chars": 3305,
+          "approx_tokens": 1032,
+          "branch_points": 28
+        },
+        "d4_concurrent": {
+          "sloc": 57,
+          "chars": 2239,
+          "approx_tokens": 621,
+          "branch_points": 12
+        },
+        "d5_audit": {
+          "sloc": 75,
+          "chars": 3523,
+          "approx_tokens": 1078,
+          "branch_points": 30
+        }
+      }
+    },
+    "cpp": {
+      "total_sloc": 238,
+      "total_approx_tokens": 3347,
+      "total_branch_points": 77,
+      "guardrail_rubric": {
+        "type_safety": 0.5,
+        "memory_safety": 0.0,
+        "race_freedom": 0.0,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 0.0,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 7.1,
+      "domains": {
+        "d1_compute": {
+          "sloc": 37,
+          "chars": 1530,
+          "approx_tokens": 486,
+          "branch_points": 9
+        },
+        "d2_data": {
+          "sloc": 58,
+          "chars": 2366,
+          "approx_tokens": 731,
+          "branch_points": 13
+        },
+        "d3_io": {
+          "sloc": 56,
+          "chars": 2437,
+          "approx_tokens": 793,
+          "branch_points": 21
+        },
+        "d4_concurrent": {
+          "sloc": 34,
+          "chars": 1425,
+          "approx_tokens": 412,
+          "branch_points": 8
+        },
+        "d5_audit": {
+          "sloc": 53,
+          "chars": 2786,
+          "approx_tokens": 925,
+          "branch_points": 26
+        }
+      }
+    },
+    "rust": {
+      "total_sloc": 329,
+      "total_approx_tokens": 3356,
+      "total_branch_points": 72,
+      "guardrail_rubric": {
+        "type_safety": 1.0,
+        "memory_safety": 1.0,
+        "race_freedom": 1.0,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 1.0,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 57.1,
+      "domains": {
+        "d1_compute": {
+          "sloc": 46,
+          "chars": 1324,
+          "approx_tokens": 447,
+          "branch_points": 8
+        },
+        "d2_data": {
+          "sloc": 81,
+          "chars": 2490,
+          "approx_tokens": 703,
+          "branch_points": 13
+        },
+        "d3_io": {
+          "sloc": 80,
+          "chars": 2708,
+          "approx_tokens": 874,
+          "branch_points": 18
+        },
+        "d4_concurrent": {
+          "sloc": 40,
+          "chars": 1183,
+          "approx_tokens": 345,
+          "branch_points": 7
+        },
+        "d5_audit": {
+          "sloc": 82,
+          "chars": 3096,
+          "approx_tokens": 987,
+          "branch_points": 26
+        }
+      }
+    },
+    "zig": {
+      "total_sloc": 404,
+      "total_approx_tokens": 4618,
+      "total_branch_points": 76,
+      "guardrail_rubric": {
+        "type_safety": 1.0,
+        "memory_safety": 0.5,
+        "race_freedom": 0.0,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 1.0,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 35.7,
+      "domains": {
+        "d1_compute": {
+          "sloc": 61,
+          "chars": 1970,
+          "approx_tokens": 658,
+          "branch_points": 12
+        },
+        "d2_data": {
+          "sloc": 122,
+          "chars": 4422,
+          "approx_tokens": 1315,
+          "branch_points": 24
+        },
+        "d3_io": {
+          "sloc": 78,
+          "chars": 3176,
+          "approx_tokens": 986,
+          "branch_points": 14
+        },
+        "d4_concurrent": {
+          "sloc": 54,
+          "chars": 1741,
+          "approx_tokens": 580,
+          "branch_points": 10
+        },
+        "d5_audit": {
+          "sloc": 89,
+          "chars": 3583,
+          "approx_tokens": 1079,
+          "branch_points": 16
+        }
+      }
+    },
+    "verispec": {
+      "total_sloc": 628,
+      "total_approx_tokens": 4293,
+      "total_branch_points": 82,
+      "guardrail_rubric": {
+        "type_safety": 1.0,
+        "memory_safety": 1.0,
+        "race_freedom": 1.0,
+        "effect_system": 1.0,
+        "contracts": 1.0,
+        "no_implicit_num": 1.0,
+        "audit_manifest": 1.0
+      },
+      "guardrail_score_pct": 100.0,
+      "domains": {
+        "d1_compute": {
+          "sloc": 91,
+          "chars": 2212,
+          "approx_tokens": 679,
+          "branch_points": 9
+        },
+        "d2_data": {
+          "sloc": 202,
+          "chars": 4801,
+          "approx_tokens": 1388,
+          "branch_points": 27
+        },
+        "d3_io": {
+          "sloc": 109,
+          "chars": 2985,
+          "approx_tokens": 768,
+          "branch_points": 15
+        },
+        "d4_concurrent": {
+          "sloc": 69,
+          "chars": 1552,
+          "approx_tokens": 406,
+          "branch_points": 9
+        },
+        "d5_audit": {
+          "sloc": 157,
+          "chars": 4389,
+          "approx_tokens": 1052,
+          "branch_points": 22
+        }
+      }
+    },
+    "csharp": {
+      "total_sloc": 279,
+      "total_approx_tokens": 2960,
+      "total_branch_points": 68,
+      "guardrail_rubric": {
+        "type_safety": 1.0,
+        "memory_safety": 1.0,
+        "race_freedom": 0.0,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 0.5,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 35.7,
+      "domains": {
+        "d1_compute": {
+          "sloc": 43,
+          "chars": 1287,
+          "approx_tokens": 433,
+          "branch_points": 9
+        },
+        "d2_data": {
+          "sloc": 68,
+          "chars": 2092,
+          "approx_tokens": 656,
+          "branch_points": 14
+        },
+        "d3_io": {
+          "sloc": 64,
+          "chars": 2200,
+          "approx_tokens": 720,
+          "branch_points": 16
+        },
+        "d4_concurrent": {
+          "sloc": 31,
+          "chars": 964,
+          "approx_tokens": 308,
+          "branch_points": 8
+        },
+        "d5_audit": {
+          "sloc": 73,
+          "chars": 2627,
+          "approx_tokens": 843,
+          "branch_points": 21
+        }
+      }
+    },
+    "go": {
+      "total_sloc": 454,
+      "total_approx_tokens": 3168,
+      "total_branch_points": 93,
+      "guardrail_rubric": {
+        "type_safety": 1.0,
+        "memory_safety": 1.0,
+        "race_freedom": 0.0,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 1.0,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 42.9,
+      "domains": {
+        "d1_compute": {
+          "sloc": 58,
+          "chars": 1078,
+          "approx_tokens": 440,
+          "branch_points": 12
+        },
+        "d2_data": {
+          "sloc": 128,
+          "chars": 2469,
+          "approx_tokens": 866,
+          "branch_points": 26
+        },
+        "d3_io": {
+          "sloc": 96,
+          "chars": 1966,
+          "approx_tokens": 707,
+          "branch_points": 19
+        },
+        "d4_concurrent": {
+          "sloc": 57,
+          "chars": 1024,
+          "approx_tokens": 351,
+          "branch_points": 10
+        },
+        "d5_audit": {
+          "sloc": 115,
+          "chars": 2294,
+          "approx_tokens": 804,
+          "branch_points": 26
+        }
+      }
+    },
+    "swift": {
+      "total_sloc": 359,
+      "total_approx_tokens": 3305,
+      "total_branch_points": 92,
+      "guardrail_rubric": {
+        "type_safety": 1.0,
+        "memory_safety": 1.0,
+        "race_freedom": 0.5,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 1.0,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 50.0,
+      "domains": {
+        "d1_compute": {
+          "sloc": 46,
+          "chars": 1490,
+          "approx_tokens": 419,
+          "branch_points": 9
+        },
+        "d2_data": {
+          "sloc": 102,
+          "chars": 3350,
+          "approx_tokens": 878,
+          "branch_points": 22
+        },
+        "d3_io": {
+          "sloc": 82,
+          "chars": 2958,
+          "approx_tokens": 795,
+          "branch_points": 23
+        },
+        "d4_concurrent": {
+          "sloc": 36,
+          "chars": 1233,
+          "approx_tokens": 334,
+          "branch_points": 6
+        },
+        "d5_audit": {
+          "sloc": 93,
+          "chars": 3650,
+          "approx_tokens": 879,
+          "branch_points": 32
+        }
+      }
+    },
+    "java": {
+      "total_sloc": 304,
+      "total_approx_tokens": 3373,
+      "total_branch_points": 74,
+      "guardrail_rubric": {
+        "type_safety": 1.0,
+        "memory_safety": 1.0,
+        "race_freedom": 0.0,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 0.5,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 35.7,
+      "domains": {
+        "d1_compute": {
+          "sloc": 44,
+          "chars": 1531,
+          "approx_tokens": 449,
+          "branch_points": 9
+        },
+        "d2_data": {
+          "sloc": 98,
+          "chars": 3806,
+          "approx_tokens": 1030,
+          "branch_points": 23
+        },
+        "d3_io": {
+          "sloc": 53,
+          "chars": 2274,
+          "approx_tokens": 653,
+          "branch_points": 15
+        },
+        "d4_concurrent": {
+          "sloc": 40,
+          "chars": 1467,
+          "approx_tokens": 396,
+          "branch_points": 7
+        },
+        "d5_audit": {
+          "sloc": 69,
+          "chars": 3061,
+          "approx_tokens": 845,
+          "branch_points": 20
+        }
+      }
+    },
+    "node": {
+      "total_sloc": 276,
+      "total_approx_tokens": 3235,
+      "total_branch_points": 77,
+      "guardrail_rubric": {
+        "type_safety": 0.0,
+        "memory_safety": 1.0,
+        "race_freedom": 0.5,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 0.0,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 21.4,
+      "domains": {
+        "d1_compute": {
+          "sloc": 37,
+          "chars": 1258,
+          "approx_tokens": 475,
+          "branch_points": 8
+        },
+        "d2_data": {
+          "sloc": 87,
+          "chars": 2781,
+          "approx_tokens": 967,
+          "branch_points": 23
+        },
+        "d3_io": {
+          "sloc": 48,
+          "chars": 1731,
+          "approx_tokens": 606,
+          "branch_points": 17
+        },
+        "d4_concurrent": {
+          "sloc": 43,
+          "chars": 1384,
+          "approx_tokens": 428,
+          "branch_points": 9
+        },
+        "d5_audit": {
+          "sloc": 61,
+          "chars": 2309,
+          "approx_tokens": 759,
+          "branch_points": 20
+        }
+      }
+    },
+    "bun": {
+      "total_sloc": 276,
+      "total_approx_tokens": 3235,
+      "total_branch_points": 77,
+      "guardrail_rubric": {
+        "type_safety": 0.0,
+        "memory_safety": 1.0,
+        "race_freedom": 0.5,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 0.0,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 21.4,
+      "domains": {
+        "d1_compute": {
+          "sloc": 37,
+          "chars": 1258,
+          "approx_tokens": 475,
+          "branch_points": 8
+        },
+        "d2_data": {
+          "sloc": 87,
+          "chars": 2781,
+          "approx_tokens": 967,
+          "branch_points": 23
+        },
+        "d3_io": {
+          "sloc": 48,
+          "chars": 1731,
+          "approx_tokens": 606,
+          "branch_points": 17
+        },
+        "d4_concurrent": {
+          "sloc": 43,
+          "chars": 1384,
+          "approx_tokens": 428,
+          "branch_points": 9
+        },
+        "d5_audit": {
+          "sloc": 61,
+          "chars": 2309,
+          "approx_tokens": 759,
+          "branch_points": 20
+        }
+      }
+    },
+    "python": {
+      "total_sloc": 236,
+      "total_approx_tokens": 2075,
+      "total_branch_points": 51,
+      "guardrail_rubric": {
+        "type_safety": 0.0,
+        "memory_safety": 1.0,
+        "race_freedom": 0.5,
+        "effect_system": 0.0,
+        "contracts": 0.0,
+        "no_implicit_num": 0.0,
+        "audit_manifest": 0.0
+      },
+      "guardrail_score_pct": 21.4,
+      "domains": {
+        "d1_compute": {
+          "sloc": 39,
+          "chars": 1126,
+          "approx_tokens": 348,
+          "branch_points": 10
+        },
+        "d2_data": {
+          "sloc": 58,
+          "chars": 1754,
+          "approx_tokens": 511,
+          "branch_points": 14
+        },
+        "d3_io": {
+          "sloc": 42,
+          "chars": 1341,
+          "approx_tokens": 402,
+          "branch_points": 10
+        },
+        "d4_concurrent": {
+          "sloc": 42,
+          "chars": 1189,
+          "approx_tokens": 327,
+          "branch_points": 6
+        },
+        "d5_audit": {
+          "sloc": 55,
+          "chars": 1840,
+          "approx_tokens": 487,
+          "branch_points": 11
+        }
+      }
+    }
+  },
+  "verispec_audits": {
+    "d1_compute": {
+      "module": "d1_compute",
+      "source": "benchmarks/langs/verispec/d1_compute.vs",
+      "total_functions": 4,
+      "pure_functions": 2,
+      "side_effect_functions": 2,
+      "contracted_functions": 3,
+      "non_main_contract_coverage": 1.0,
+      "total_unchecked_blocks": 0,
+      "max_mutable_locals": 3,
+      "avg_mutable_locals": 1.25,
+      "max_cyclomatic_complexity": 5,
+      "wm_bound_exceeded_functions": [],
+      "human_review_focus_count": 1,
+      "human_review_focus": [
+        {
+          "function": "main",
+          "domain": "compute",
+          "reasons": [
+            "external I/O surface"
+          ]
+        }
+      ],
+      "warnings": [],
+      "functions": [
+        {
+          "name": "init_grid",
+          "domain": "compute",
+          "declared_effects": [
+            "pure"
+          ],
+          "requires": 3,
+          "ensures": 0,
+          "mutable_vars": 0,
+          "immutable_vars": 1,
+          "cyclomatic_complexity": 2,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "step_stencil",
+          "domain": "compute",
+          "declared_effects": [
+            "pure"
+          ],
+          "requires": 3,
+          "ensures": 0,
+          "mutable_vars": 0,
+          "immutable_vars": 4,
+          "cyclomatic_complexity": 3,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "run_once",
+          "domain": "compute",
+          "declared_effects": [
+            "alloc"
+          ],
+          "requires": 0,
+          "ensures": 1,
+          "mutable_vars": 3,
+          "immutable_vars": 1,
+          "cyclomatic_complexity": 3,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "main",
+          "domain": "compute",
+          "declared_effects": [
+            "alloc",
+            "io"
+          ],
+          "requires": 0,
+          "ensures": 0,
+          "mutable_vars": 2,
+          "immutable_vars": 3,
+          "cyclomatic_complexity": 5,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        }
+      ]
+    },
+    "d2_data": {
+      "module": "d2_data",
+      "source": "benchmarks/langs/verispec/d2_data.vs",
+      "total_functions": 6,
+      "pure_functions": 2,
+      "side_effect_functions": 4,
+      "contracted_functions": 5,
+      "non_main_contract_coverage": 1.0,
+      "total_unchecked_blocks": 0,
+      "max_mutable_locals": 3,
+      "avg_mutable_locals": 1.67,
+      "max_cyclomatic_complexity": 9,
+      "wm_bound_exceeded_functions": [],
+      "human_review_focus_count": 1,
+      "human_review_focus": [
+        {
+          "function": "main",
+          "domain": "data",
+          "reasons": [
+            "external I/O surface"
+          ]
+        }
+      ],
+      "warnings": [],
+      "functions": [
+        {
+          "name": "lcg_step",
+          "domain": "data",
+          "declared_effects": [
+            "pure"
+          ],
+          "requires": 1,
+          "ensures": 1,
+          "mutable_vars": 0,
+          "immutable_vars": 0,
+          "cyclomatic_complexity": 1,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "heap_push",
+          "domain": "data",
+          "declared_effects": [
+            "alloc"
+          ],
+          "requires": 2,
+          "ensures": 0,
+          "mutable_vars": 1,
+          "immutable_vars": 3,
+          "cyclomatic_complexity": 3,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "heap_sift_down",
+          "domain": "data",
+          "declared_effects": [
+            "pure"
+          ],
+          "requires": 1,
+          "ensures": 0,
+          "mutable_vars": 2,
+          "immutable_vars": 5,
+          "cyclomatic_complexity": 5,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "dijkstra_sum",
+          "domain": "data",
+          "declared_effects": [
+            "alloc"
+          ],
+          "requires": 1,
+          "ensures": 1,
+          "mutable_vars": 2,
+          "immutable_vars": 6,
+          "cyclomatic_complexity": 9,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "run_once",
+          "domain": "data",
+          "declared_effects": [
+            "alloc"
+          ],
+          "requires": 0,
+          "ensures": 1,
+          "mutable_vars": 3,
+          "immutable_vars": 14,
+          "cyclomatic_complexity": 6,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "main",
+          "domain": "data",
+          "declared_effects": [
+            "alloc",
+            "io"
+          ],
+          "requires": 0,
+          "ensures": 0,
+          "mutable_vars": 2,
+          "immutable_vars": 3,
+          "cyclomatic_complexity": 5,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        }
+      ]
+    },
+    "d3_io": {
+      "module": "d3_io",
+      "source": "benchmarks/langs/verispec/d3_io.vs",
+      "total_functions": 3,
+      "pure_functions": 1,
+      "side_effect_functions": 2,
+      "contracted_functions": 1,
+      "non_main_contract_coverage": 0.5,
+      "total_unchecked_blocks": 0,
+      "max_mutable_locals": 4,
+      "avg_mutable_locals": 2.0,
+      "max_cyclomatic_complexity": 8,
+      "wm_bound_exceeded_functions": [],
+      "human_review_focus_count": 2,
+      "human_review_focus": [
+        {
+          "function": "process_logs",
+          "domain": "io",
+          "reasons": [
+            "external I/O surface"
+          ]
+        },
+        {
+          "function": "main",
+          "domain": "io",
+          "reasons": [
+            "external I/O surface"
+          ]
+        }
+      ],
+      "warnings": [],
+      "functions": [
+        {
+          "name": "combine_key",
+          "domain": "io",
+          "declared_effects": [
+            "pure"
+          ],
+          "requires": 0,
+          "ensures": 0,
+          "mutable_vars": 0,
+          "immutable_vars": 2,
+          "cyclomatic_complexity": 1,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "process_logs",
+          "domain": "io",
+          "declared_effects": [
+            "alloc",
+            "fs_read"
+          ],
+          "requires": 0,
+          "ensures": 1,
+          "mutable_vars": 4,
+          "immutable_vars": 10,
+          "cyclomatic_complexity": 7,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "main",
+          "domain": "io",
+          "declared_effects": [
+            "alloc",
+            "fs_read",
+            "io"
+          ],
+          "requires": 0,
+          "ensures": 0,
+          "mutable_vars": 2,
+          "immutable_vars": 6,
+          "cyclomatic_complexity": 8,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        }
+      ]
+    },
+    "d4_concurrent": {
+      "module": "d4_concurrent",
+      "source": "benchmarks/langs/verispec/d4_concurrent.vs",
+      "total_functions": 3,
+      "pure_functions": 1,
+      "side_effect_functions": 2,
+      "contracted_functions": 2,
+      "non_main_contract_coverage": 1.0,
+      "total_unchecked_blocks": 0,
+      "max_mutable_locals": 2,
+      "avg_mutable_locals": 1.67,
+      "max_cyclomatic_complexity": 5,
+      "wm_bound_exceeded_functions": [],
+      "human_review_focus_count": 2,
+      "human_review_focus": [
+        {
+          "function": "run_once",
+          "domain": "concurrent",
+          "reasons": [
+            "multi-threaded parallel_for"
+          ]
+        },
+        {
+          "function": "main",
+          "domain": "concurrent",
+          "reasons": [
+            "external I/O surface",
+            "multi-threaded parallel_for"
+          ]
+        }
+      ],
+      "warnings": [],
+      "functions": [
+        {
+          "name": "compute_partition",
+          "domain": "concurrent",
+          "declared_effects": [
+            "pure"
+          ],
+          "requires": 2,
+          "ensures": 1,
+          "mutable_vars": 2,
+          "immutable_vars": 0,
+          "cyclomatic_complexity": 4,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "run_once",
+          "domain": "concurrent",
+          "declared_effects": [
+            "alloc",
+            "parallel"
+          ],
+          "requires": 0,
+          "ensures": 1,
+          "mutable_vars": 1,
+          "immutable_vars": 2,
+          "cyclomatic_complexity": 3,
+          "unchecked_blocks": 0,
+          "parallel_loops": 1
+        },
+        {
+          "name": "main",
+          "domain": "concurrent",
+          "declared_effects": [
+            "alloc",
+            "parallel",
+            "io"
+          ],
+          "requires": 0,
+          "ensures": 0,
+          "mutable_vars": 2,
+          "immutable_vars": 3,
+          "cyclomatic_complexity": 5,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        }
+      ]
+    },
+    "d5_audit": {
+      "module": "d5_audit",
+      "source": "benchmarks/langs/verispec/d5_audit.vs",
+      "total_functions": 3,
+      "pure_functions": 1,
+      "side_effect_functions": 2,
+      "contracted_functions": 2,
+      "non_main_contract_coverage": 1.0,
+      "total_unchecked_blocks": 0,
+      "max_mutable_locals": 5,
+      "avg_mutable_locals": 2.67,
+      "max_cyclomatic_complexity": 8,
+      "wm_bound_exceeded_functions": [],
+      "human_review_focus_count": 2,
+      "human_review_focus": [
+        {
+          "function": "run_ledger",
+          "domain": "audit",
+          "reasons": [
+            "external I/O surface"
+          ]
+        },
+        {
+          "function": "main",
+          "domain": "audit",
+          "reasons": [
+            "external I/O surface"
+          ]
+        }
+      ],
+      "warnings": [],
+      "functions": [
+        {
+          "name": "evaluate_tx",
+          "domain": "audit",
+          "declared_effects": [
+            "pure"
+          ],
+          "requires": 2,
+          "ensures": 1,
+          "mutable_vars": 1,
+          "immutable_vars": 5,
+          "cyclomatic_complexity": 6,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "run_ledger",
+          "domain": "audit",
+          "declared_effects": [
+            "alloc",
+            "fs_read"
+          ],
+          "requires": 0,
+          "ensures": 1,
+          "mutable_vars": 5,
+          "immutable_vars": 11,
+          "cyclomatic_complexity": 6,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        },
+        {
+          "name": "main",
+          "domain": "audit",
+          "declared_effects": [
+            "alloc",
+            "fs_read",
+            "io"
+          ],
+          "requires": 0,
+          "ensures": 0,
+          "mutable_vars": 2,
+          "immutable_vars": 6,
+          "cyclomatic_complexity": 8,
+          "unchecked_blocks": 0,
+          "parallel_loops": 0
+        }
+      ]
+    }
+  }
+}

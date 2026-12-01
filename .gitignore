@@ -1,0 +1,29 @@
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Compiled benchmark binaries & intermediate build dirs
+benchmarks/build/
+benchmarks/build_test/
+benchmarks/langs/csharp/*/bin/
+benchmarks/langs/csharp/*/obj/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.class
+
+# Regenerable deterministic benchmark input files (~16 MB; recreate via `python benchmarks/generate_data.py`)
+benchmarks/data/bench_logs.txt
+benchmarks/data/bench_ledger.txt
+
+# Local Zenodo release zip bundles & temporary print artifacts
+dist/
+paper/*.html
+
+# Secrets & OS junk
+.env
+.DS_Store
+Thumbs.db

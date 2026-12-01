@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this research, benchmark suite, or VeriSpec v0.1 prototype compiler, please cite it using the metadata below."
+title: "Co-Designing Programming Languages for Humans, AI Agents, and Machines: Empirical Foundations for Domain-Balanced, Auditable, and Compiler-Verified Software"
+type: software
+version: "1.0.0"
+date-released: "2026-12-01"
+repository-code: "https://github.com/hobby-programmer-5000/tri-stakeholder-pl-design"
+url: "https://github.com/hobby-programmer-5000/tri-stakeholder-pl-design"
+license: "MIT"
+authors:
+  - alias: "hobby-programmer-5000"
+    email: "hobbyprogrammer5000@gmail.com"
+    affiliation: "Independent Researcher"
+  - name: "Gemini 4 Neon (Antigravity)"
+    affiliation: "AI Co-Author (Google DeepMind Model via Antigravity)"
+keywords:
+  - programming language design
+  - human-AI collaboration
+  - compiler verification
+  - software auditability
+  - cross-domain benchmarking
+  - design by contract
+  - effect systems
+  - LLM code generation
+abstract: >-
+  Companion repository, 12-language x 5-domain benchmark suite, VeriSpec v0.1 prototype compiler,
+  interactive bouncing-ball race visualization, 180-run Google GenAI Interactions API verification
+  dataset, and English/Korean Zenodo archival manuscripts proposing a tri-stakeholder programming
+  language design direction balancing human auditability, compiler-verified AI generation, and
+  cross-domain machine execution efficiency.

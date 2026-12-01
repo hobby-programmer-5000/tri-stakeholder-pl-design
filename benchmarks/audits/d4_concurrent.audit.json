@@ -1,0 +1,80 @@
+{
+  "module": "d4_concurrent",
+  "source": "benchmarks/langs/verispec/d4_concurrent.vs",
+  "total_functions": 3,
+  "pure_functions": 1,
+  "side_effect_functions": 2,
+  "contracted_functions": 2,
+  "non_main_contract_coverage": 1.0,
+  "total_unchecked_blocks": 0,
+  "max_mutable_locals": 2,
+  "avg_mutable_locals": 1.67,
+  "max_cyclomatic_complexity": 5,
+  "wm_bound_exceeded_functions": [],
+  "human_review_focus_count": 2,
+  "human_review_focus": [
+    {
+      "function": "run_once",
+      "domain": "concurrent",
+      "reasons": [
+        "multi-threaded parallel_for"
+      ]
+    },
+    {
+      "function": "main",
+      "domain": "concurrent",
+      "reasons": [
+        "external I/O surface",
+        "multi-threaded parallel_for"
+      ]
+    }
+  ],
+  "warnings": [],
+  "functions": [
+    {
+      "name": "compute_partition",
+      "domain": "concurrent",
+      "declared_effects": [
+        "pure"
+      ],
+      "requires": 2,
+      "ensures": 1,
+      "mutable_vars": 2,
+      "immutable_vars": 0,
+      "cyclomatic_complexity": 4,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    },
+    {
+      "name": "run_once",
+      "domain": "concurrent",
+      "declared_effects": [
+        "alloc",
+        "parallel"
+      ],
+      "requires": 0,
+      "ensures": 1,
+      "mutable_vars": 1,
+      "immutable_vars": 2,
+      "cyclomatic_complexity": 3,
+      "unchecked_blocks": 0,
+      "parallel_loops": 1
+    },
+    {
+      "name": "main",
+      "domain": "concurrent",
+      "declared_effects": [
+        "alloc",
+        "parallel",
+        "io"
+      ],
+      "requires": 0,
+      "ensures": 0,
+      "mutable_vars": 2,
+      "immutable_vars": 3,
+      "cyclomatic_complexity": 5,
+      "unchecked_blocks": 0,
+      "parallel_loops": 0
+    }
+  ]
+}
